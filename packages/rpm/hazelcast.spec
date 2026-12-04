@@ -87,6 +87,7 @@ printf "\n\nUse 'hz start' or 'systemctl start hazelcast' to start the Hazelcast
 %endif
 %{_prefix}/lib/hazelcast/NOTICE
 %{_prefix}/lib/hazelcast/bin
+%{_prefix}/lib/hazelcast/bom.cdx.json
 %{_prefix}/lib/hazelcast/lib
 %{_prefix}/lib/hazelcast/licenses
 %{_prefix}/lib/hazelcast/release_notes.txt
