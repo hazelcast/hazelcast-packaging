@@ -33,7 +33,10 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       id-token: write
-    container: rockylinux:9
+    # Pinned temporarily to 9.3 because rockylinux:9.9+ omits PATH in later image metadata,
+    # causing GITHUB_PATH updates (e.g., setup-jfrog-cli) to wipe system paths. Revert when
+    # issue is fixed. See related issue https://github.com/actions/runner/issues/4880
+    container: rockylinux:9.3
     env:
       HZ_VERSION: ${{ inputs.HZ_VERSION }}
       PACKAGE_VERSION: ${{ inputs.PACKAGE_VERSION || inputs.HZ_VERSION }}
