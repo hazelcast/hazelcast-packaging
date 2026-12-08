@@ -27,6 +27,7 @@ jobs:
     name: Publish RPM repository definition (`${{ inputs.RELEASE_CHANNEL }}`@${{ inputs.ENVIRONMENT }})
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       id-token: write
     environment: ${{ inputs.ENVIRONMENT }}
     env:
