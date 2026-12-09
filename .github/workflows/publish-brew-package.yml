@@ -35,6 +35,7 @@ jobs:
     environment: ${{ inputs.ENVIRONMENT }}
     runs-on: macos-latest
     permissions:
+      contents: read
       id-token: write
     outputs:
       pull-request-operation: ${{ steps.create-pull-request.outputs.pull-request-operation }}
