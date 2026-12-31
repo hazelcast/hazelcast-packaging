@@ -10,6 +10,7 @@ Epoch:      1
 Release:    %{releaseversion}
 Summary:    Hazelcast is a streaming and memory-first application platform.
 
+License:    OtherLicense
 URL:		https://www.hazelcast.com/
 
 Source0:    %{hzdistribution}-%{hzversion}.tar.gz
