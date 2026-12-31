@@ -9,4 +9,3 @@ Depends: java${JAVA_VERSION}-sdk-headless | default-jdk-headless
 Maintainer: Hazelcast Platform Team <platform@hazelcast.com>
 Description: A tool that allows users to install & run Hazelcast
 Homepage: https://www.hazelcast.com/
-License: ASL 2.0
